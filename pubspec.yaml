@@ -1,0 +1,77 @@
+name: savvy_bee_invest
+description: Savvy Bee Invest (SABI) - AI-powered robo-advisory platform for Nigerian investors
+publish_to: 'none'
+version: 1.0.0+4
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Design
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  
+  # Video
+  video_player: ^2.8.1
+  chewie: ^1.7.4
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.3
+  firebase_storage: ^12.3.2
+  firebase_analytics: ^11.3.3
+  # google_sign_in: ^6.1.6  # Temporarily disabled due to dependency conflict with Firebase
+  
+  # Networking
+  http: ^1.1.2
+  dio: ^5.4.0
+  
+  # Utilities
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  uuid: ^4.2.1
+  equatable: ^2.0.5
+  flutter_dotenv: ^5.1.1
+  crypto: ^3.0.3
+  connectivity_plus: ^5.0.2
+  
+  # Animations
+  lottie: ^2.7.0
+  animations: ^2.0.8
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+  font_awesome_flutter: ^10.6.0
+  
+  # Charts
+  fl_chart: ^0.68.0
+  
+  # Markdown
+  flutter_markdown: ^0.6.18
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/videos/
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - .env
+  
+

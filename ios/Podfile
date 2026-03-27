@@ -1,0 +1,145 @@
+platform :ios, '13.0'
+
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure flutter pub get is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Generated.xcconfig, then run flutter pub get"
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+require 'fileutils'
+
+flutter_ios_podfile_setup
+
+target 'Runner' do
+  use_frameworks! :linkage => :static
+  use_modular_headers!
+
+  flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  def strip_g_flags(build_settings)
+    flag_keys = [
+      'OTHER_CFLAGS',
+      'OTHER_CPLUSPLUSFLAGS',
+      'OTHER_SWIFT_FLAGS',
+      'OTHER_LDFLAGS',
+      'OTHER_CFLAGS[sdk=iphonesimulator*]',
+      'OTHER_CPLUSPLUSFLAGS[sdk=iphonesimulator*]',
+      'OTHER_SWIFT_FLAGS[sdk=iphonesimulator*]',
+      'OTHER_LDFLAGS[sdk=iphonesimulator*]',
+    ]
+
+    flag_keys.each do |key|
+      next unless build_settings[key]
+
+      if build_settings[key].is_a?(Array)
+        build_settings[key] = build_settings[key].reject do |flag|
+          flag_str = flag.to_s
+          flag_str == '-G' || flag_str.match?(/\A-G[A-Z_]/)
+        end
+      elsif build_settings[key].is_a?(String)
+        build_settings[key] = build_settings[key]
+          .gsub(/\s+-G\s+/, ' ')
+          .gsub(/\s+-G[A-Z0-9_\-]+/, ' ')
+          .gsub(/\s+-G$/, '')
+          .gsub(/^-G\s+/, '')
+          .gsub(/-G[A-Z0-9_\-]+/, '')
+          .strip
+      end
+    end
+  end
+
+  def strip_file_level_g_flags(target)
+    target.build_phases.each do |phase|
+      next unless phase.respond_to?(:files)
+
+      phase.files.each do |file|
+        next unless file.respond_to?(:settings) && file.settings
+        flags = file.settings['COMPILER_FLAGS']
+        next unless flags.is_a?(String) && flags.include?('-G')
+
+        cleaned = flags.gsub('-GCC_WARN_INHIBIT_ALL_WARNINGS', '-Wno-everything')
+        cleaned = cleaned
+          .gsub(/\s+-G[A-Z0-9_\-]*/, ' ')
+          .gsub(/^-G[A-Z0-9_\-]*/, '')
+          .strip
+
+        file.settings['COMPILER_FLAGS'] = cleaned
+      end
+    end
+  end
+
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+
+    target.build_configurations.each do |config|
+      if config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 13.0
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '13.0'
+      end
+
+      config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = 'i386 x86_64'
+
+      if target.name.downcase.include?('firebase') || target.name == 'cloud_firestore'
+        config.build_settings['DEFINES_MODULE'] = 'YES'
+        config.build_settings['CLANG_ENABLE_MODULES'] = 'YES'
+        config.build_settings['SWIFT_INSTALL_OBJC_HEADER'] = 'YES'
+        config.build_settings['SWIFT_OBJC_INTERFACE_HEADER_NAME'] = "#{target.name}-Swift.h"
+      end
+
+      strip_g_flags(config.build_settings)
+    end
+
+    strip_file_level_g_flags(target)
+
+    if target.name == 'FirebaseFirestore'
+      unless target.shell_script_build_phases.any? { |phase| phase.name == 'FF Create Swift Header Stub' }
+        phase = target.new_shell_script_build_phase('FF Create Swift Header Stub')
+        phase.shell_script = <<~SCRIPT
+          header_path="$TARGET_BUILD_DIR/$PRODUCT_NAME.framework/Headers/$PRODUCT_NAME-Swift.h"
+          if [ ! -f "$header_path" ]; then
+            echo "// Generated Swift header stub to satisfy module map" > "$header_path"
+          fi
+        SCRIPT
+      end
+    end
+  end
+
+  def patch_basic_seq(path)
+    return unless File.exist?(path)
+
+    content = File.read(path)
+    updated = content
+      .gsub('Traits::template CallSeqFactory', 'Traits::CallSeqFactory')
+      .gsub('Traits::CheckResultAndRunNext<', 'Traits::template CheckResultAndRunNext<')
+
+    return if updated == content
+
+    FileUtils.chmod('u+w', path) unless File.writable?(path)
+    File.write(path, updated)
+    puts "Patched gRPC basic_seq: #{path}"
+  end
+
+  patch_basic_seq(File.join(installer.sandbox.root, 'gRPC-Core/src/core/lib/promise/detail/basic_seq.h'))
+  patch_basic_seq(File.join(installer.sandbox.root, 'gRPC-C++/src/core/lib/promise/detail/basic_seq.h'))
+end

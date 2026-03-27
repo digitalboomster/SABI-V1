@@ -1,0 +1,183 @@
+# Nahl_One.One__PRD 2.pdf
+pages: 6
+
+--- page 1 ---
+Product Spec: Savvy Bee Invest Agent (AI Wealth &
+Portfolio Engine)
+Codename: Project Pollinate
+Product Type: AI Robo-Advisory Platform
+Stage: V2 (Core differentiator)
+Objective: Empower users to build, understand, and optimize investment portfolios
+automatically — using AI-driven, contextual, and educational insights.
+1. AI Risk Profiling Engine
+Description:
+Dynamic risk assessment model that classifies users into profiles (Conservative, Moderate,
+Aggressive, Ethical/Value-driven) using conversational AI. Goes beyond forms — understands
+real-life tradeoffs, personality cues, and financial goals.
+How it works:
+●
+Conversational AI collects qualitative inputs (confidence, priorities, financial fears).
+●
+Quantitative layer scores income, expenses, and horizon.
+●
+Uses NLP sentiment analysis to detect over/under-confidence bias.
+Outcome: Accurate, adaptive risk score and user persona → foundation for portfolio
+construction.
+Parity With: Wealthfront’s “Path” + Vise’s client profiling.
+2. Portfolio Construction Engine
+Description:
+Features:
+Algorithm that translates user profile + goals + constraints into optimized model portfolios.
+●
+Multi-asset allocation (Mutual funds, Fixed Income, Equities, Sukuk, etc).
+●
+Bias toward regulated Nigerian assets initially.
+--- page 2 ---
+●
+●
+Shariah filter (optional toggle) for compliant portfolios.
+Global diversification via ETF proxies (simulated first phase).
+Outcome: Instantly generated mock or live portfolios that balance return vs. risk.
+AI Behavior: Uses Markowitz-inspired optimization blended with heuristics for local market
+data.
+3. Portfolio Simulation & “Mock Investing” Mode
+Description:
+Features:
+Interactive, gamified simulation allowing users to test strategies without real capital.
+●
+Simulate investing ₦10,000–₦1,000,000 in a given portfolio.
+●
+Track “virtual returns” using real market data.
+●
+AI gives coaching feedback —
+this quarter.
+”
+“Your conservative portfolio outperformed inflation by 3%
+●
+Ties directly to education layer.
+Outcome: Drives confidence → conversion to live investing.
+Parity With: Vise’s practice portfolios + Wealthfront’s Path.
+4. Auto-Rebalancing System
+Description:
+Continuous monitoring of portfolio composition. Automatically adjusts holdings when drift
+exceeds threshold (e.g. 5%).
+Features:
+●
+AI triggers periodic rebalancing suggestions.
+●
+User can toggle auto/manual.
+--- page 3 ---
+●
+●
+Considers tax and transaction cost minimization.
+Explains why —
+rebalanced to reduce risk.
+“Your equity exposure exceeded target due to market growth; we
+”
+Outcome: Stable portfolio aligned with original risk target.
+Parity With: Wealthfront’s automatic rebalancing + Vise’s personalized reallocation.
+5. AI-Driven Investment Insights & Education
+Description:
+Features:
+Contextual intelligence layer — transforms complex performance data into intuitive stories.
+●
+“Explain my portfolio” mode using conversational AI.
+●
+Daily/weekly insights (market summary, personalized news relevance).
+●
+AI creates “teachable moments” (links back to Savvy Bee quizzes).
+Outcome: User understanding, confidence, and retention.
+Parity With: Vise’s Explainable AI engine.
+6. Goal-Based Investing Framework
+Description:
+Features:
+Allows users to tag each portfolio to a life goal (e.g. home, retirement, business, education).
+●
+AI creates target contribution plan for each goal.
+●
+Calculates future value, expected shortfall, and adjustment needed.
+●
+“Progress to Goal” visualized via Financial Health Dashboard.
+Outcome: Connects emotional motivation → disciplined investing.
+Parity With: Wealthfront’s Goal Tracking.
+--- page 4 ---
+7. Smart Tax & Yield Optimization (Nigeria-Aware)
+Description:
+AI evaluates after-tax performance, identifies potential withholding tax or capital gains, and
+suggests optimal instruments (e.g. FGN Bonds, Sukuk).
+Features:
+●
+Nigerian tax logic engine (CBN, SEC-compliant).
+●
+Tax-efficient reinvestment prompts.
+●
+Summary of “Tax Saved” metric.
+Outcome: Higher post-tax yield; localized relevance.
+Parity With: Wealthfront Tax-Loss Harvesting, localized for Nigeria.
+8. Partner Investment Marketplace Integration
+Description:
+Single pane of access to regulated partners (Cordros, Alpha Morgan, ARM, etc.) with secure
+API-based onboarding and execution.
+Features:
+●
+Invest instantly from wallet.
+●
+View all holdings across partners in unified dashboard.
+●
+Compare yields, fees, and performance.
+●
+Partner transparency: “Cordros Growth Fund, 3-year avg return 14.2%.
+”
+Outcome: Trusted regulated access layer with transparent UX.
+Parity With: Betterment’s ETF integration layer.
+9. Continuous AI Monitoring & Portfolio Health Score
+--- page 5 ---
+Description:
+AI engine that computes an ongoing Portfolio Health Score (0–100) based on diversification,
+volatility, liquidity, and progress toward goals.
+Features:
+●
+Visual “Bee Hive” meter.
+●
+Actionable insights: “Your liquidity ratio dropped; consider adding a short-term fund.
+”
+●
+Predictive warnings — detects underperformance early.
+Outcome: Real-time engagement and self-correcting investing behavior.
+Parity With: Vise’s continuous optimization + Wealthfront’s monitoring system.
+10. Social & Collaborative Investing Layer (Future)
+Description:
+Community-based investing feature — users can view anonymized top performer strategies or
+collaborate in groups (e.g.
+“Investment Circles”).
+Features:
+●
+Leaderboards (ROI-based, anonymized).
+●
+Group investing pools (via Khalia extension).
+●
+AI “Trend Mirror”
+— highlights what similar profiles are investing in.
+Outcome: Fosters community trust and viral retention.
+Parity With: Public.com community investing + Vise’s advisor social insights.
+🧩 AI Architecture Summary
+●
+●
+Foundation Models: Fine-tuned LLM (for conversational layer) + Portfolio optimization
+model (reinforcement learning).
+Data Sources: Partner APIs (fund performance, NAVs), Market indices, CBN data.
+--- page 6 ---
+●
+●
+Explainability Layer: Natural language explanation of AI decisions (meets SEC
+transparency requirements).
+Training Loop: Feedback from user interactions → improves model personalization.
+🎯 Product Outcomes
+●
+●
+●
+●
+30% increase in user retention post onboarding.
+25% conversion from mock portfolios → real investing.
+15% improvement in user’s investment performance vs. baseline inflation.
+10k+ users onboarded by Q2 2026.

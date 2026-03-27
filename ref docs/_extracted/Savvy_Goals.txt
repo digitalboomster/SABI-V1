@@ -1,0 +1,178 @@
+Product Requirements Document (PRD)
+Savvy Goals – V1
+Product Owner: Savvy Bee Product Pillar: Savings & Wealth Formation Target Release: Core Loop Launch Primary Users: Gen Z & Millennial individuals
+
+1. Problem Statement
+Most financial goal tools fail because they are static, naive, and disconnected from reality. Users set goals once, miss targets, and quietly abandon them especially in volatile economies like Nigeria where income, inflation, and obligations shift constantly.
+Savvy Goals reframes goal-setting as a living system, one that adapts to income volatility, life events, emotional motivation, and time. Goals are no longer passive targets; they become active agents that negotiate with budgets, savings, and future plans in real time.
+
+2. Product Vision
+Savvy Goals is an AI-powered goal orchestration layer that:
+	•	Translates life intentions into executable financial plans
+	•	Continuously adapts to income, behavior, and shocks
+	•	Motivates users emotionally, not just numerically
+	•	Bridges short-term discipline with long-term wealth outcomes
+
+
+
+3. Core Features 
+
+Feature 1: Life-to-Goal Translation Engine (AI)
+Description Users don’t start with numbers—they start with intentions (“I want to relocate”, “I want peace of mind”). Savvy Goals uses conversational AI to translate vague life goals into concrete financial targets, timelines, and required behaviors.
+User Stories
+	•	As a user, I want help turning dreams into plans.
+	•	As a beginner, I don’t know how much my goal should cost.
+Scenarios
+	•	“I want to move abroad” → system estimates cost, phases, buffers
+	•	“Emergency fund” → goal sized to lifestyle & obligations
+Success Metrics
+	•	Goal creation completion rate
+	•	% of users creating ≥2 goals
+	•	Reduction in abandoned goals
+
+Feature 2: Goal Archetypes & Motivation Profiles
+Description Goals are classified into archetypes: safety (emergency), freedom (travel), growth (investment), obligation (school fees), legacy. Each archetype determines funding rules, flexibility, and nudging style.
+User Stories
+	•	As a user, I want goals treated differently.
+	•	As a planner, I want critical goals protected.
+Scenarios
+	•	Emergency goal locked from withdrawals
+	•	Travel goal allowed flexible funding
+Success Metrics
+	•	Goal survival rate
+	•	Reduced withdrawals from critical goals
+
+Feature 3: Dynamic Goal Funding Engine (AI Knockout)
+Description Savvy Goals automatically adjusts contribution amounts based on income variability, spending behavior, and competing goals—without breaking user trust.
+User Stories
+	•	As a freelancer, I want goals to adapt to my cashflow.
+	•	As a salaried user, I want consistency.
+Scenarios
+	•	Income spike → increased goal funding
+	•	Lean month → reduced contribution, timeline recalculated
+Success Metrics
+	•	Goal adherence rate
+	•	Reduced missed contributions
+Feature 4: Multi-Goal Conflict Resolver
+Description When goals compete, Savvy Goals acts as a mediator—showing trade-offs, suggesting reordering, or splitting funding intelligently.
+User Stories
+	•	As a user, I want clarity when goals clash.
+	•	As a realist, I want honesty.
+Scenarios
+	•	Wedding vs emergency fund → system suggests prioritization
+	•	Two time-bound goals → funding split proposal
+Success Metrics
+	•	User acceptance of AI recommendations
+	•	Reduced goal abandonment
+Feature 5: Timeline Visualization & Milestone Mapping
+Description Goals are visualized as timelines with milestones, checkpoints, and “risk zones” where failure is likely without intervention.
+User Stories
+	•	As a visual thinker, I want to see progress clearly.
+	•	As a motivated user, milestones matter.
+Scenarios
+	•	Missed milestone → corrective action suggested
+	•	Early progress → positive reinforcement
+Success Metrics
+	•	Milestone completion rate
+	•	Increased engagement over time
+
+Feature 6: Goal Stress Testing & What-If Simulator (AI Knockout)
+Description Users can simulate shocks—income loss, inflation, new dependents—to see which goals survive and what adjustments are required.
+User Stories
+	•	As a cautious user, I want foresight.
+	•	As a planner, I want resilience.
+Scenarios
+	•	Inflation +15% → goal cost updated
+	•	Income drop → timeline extended
+Success Metrics
+	•	Simulation usage rate
+	•	Post-simulation corrective actions
+
+
+Feature 7: Emotional Motivation Layer & Storytelling
+Description Goals are anchored emotionally using names, visuals, progress stories, and future-self narratives—making them harder to abandon.
+User Stories
+	•	As a user, I want goals to feel real.
+	•	As a procrastinator, I need emotional pull.
+Scenarios
+	•	AI-generated “future moment” messages
+	•	Visual progress celebrations
+Success Metrics
+	•	Reduced goal dormancy
+	•	Increased long-term retention
+
+Feature 8: Group & Social Goals (Khalia-Inspired)
+Description Users can create shared goals with friends, partners, or communities—introducing accountability, visibility, and social motivation.
+User Stories
+	•	As a couple, we want shared goals.
+	•	As a group, we want transparency.
+Scenarios
+	•	Group trip savings
+	•	Family school fees fund
+Success Metrics
+	•	Group goal creation rate
+	•	Contribution consistency
+
+
+Feature 9: Seamless Savings & Investment Routing
+Description Each goal intelligently routes funds into the appropriate product: SmartSave, Vaults, SavvyDollar, GoldNest, or Savvy Bee Invest—based on time horizon and risk.
+User Stories
+	•	As a user, I don’t want to choose instruments.
+	•	As a long-term saver, I want optimization.
+Scenarios
+	•	Short-term goal → cash savings
+	•	Long-term goal → investment allocation
+Success Metrics
+	•	Correct routing accuracy
+	•	Asset growth per goal
+
+Feature 10: NAHL Goal Companion (AI Interface)
+Description NAHL explains progress, delays, trade-offs, and motivates users acting as a coach rather than a tracker.
+User Stories
+	•	As a user, I want encouragement and clarity.
+	•	As a learner, I want explanations.
+Scenarios
+	•	The user asks “Why am I behind?”
+	•	NAHL suggests adjustments
+Success Metrics
+	•	Chat engagement
+	•	User trust & satisfaction scores
+
+4. Product Philosophy
+Savvy Goals treats goals as living entities:
+	•	They adapt
+	•	They negotiate
+	•	They protect the future self
+This moves users from intent → discipline → achievement → wealth.
+
+Appendix A: AI & Data Requirements
+	•	Goal classification models
+	•	Cost estimation engines
+	•	Timeline forecasting
+	•	Simulation & stress testing models
+	•	Explainability layer
+
+Appendix B: Feature → Engineering Mapping
+Feature
+Engineering Needs
+Life Translation
+NLP + estimation models
+Archetypes
+Rule engine
+Funding Engine
+Cashflow analysis
+Conflict Resolver
+Optimization logic
+Timelines
+Visualization layer
+Stress Testing
+Simulation engine
+Motivation
+Content & media system
+Group Goals
+Permissions & ledgers
+Routing
+Product orchestration
+NAHL
+LLM orchestration
+

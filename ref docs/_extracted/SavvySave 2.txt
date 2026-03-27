@@ -1,0 +1,270 @@
+# SavvySave 2.pdf
+pages: 11
+
+--- page 1 ---
+1. SmartSave (automated micro-savings).
+2. Goal Pots (personalized targets).
+3. Vaults (locked savings).
+4. SavvyDollar (USD-denominated savings).
+5. GoldNest (fractional gold saving).
+6. Group Goals (collaborative savings).
+7. AutoRound (transaction rounding).
+8. Challenge Save (gamified savings).
+9. FlexiSave (instant-access savings).
+10. Mudarabah Save (ethical, profit-sharing savings).
+AI Behaviors:
+● Recommends optimal savings plans based on cash flow.
+● Predicts when users might fall short of goals and prompts corrective action.
+● Auto-rebalances between savings and investments for best yield.
+PRODUCT REQUIREMENT DOCUMENT
+(PRD)
+Savvy Bee Savings System – V1
+1. Product Summary
+--- page 2 ---
+Savvy Bee Savings System enables users to build sustainable saving habits through
+automated, goal-driven, and asset-diversified savings tools. The system combines micro-
+savings, USD and gold-denominated savings, goal pots, locked vaults, group saving, and
+Shariah-compliant products—powered by AI-driven optimization and nudges.
+This PRD covers ten savings products plus three AI systems.
+2. Problem Statement
+Most young consumers in emerging markets:
+● Struggle with irregular income and poor liquidity planning
+● Lack access to simple, flexible saving tools
+● Do not meet personal finance goals (rent, travel, emergency fund)
+● Are overwhelmed by too many fintech products without guidance
+● Avoid locked savings due to fear of needing instant cash
+● Need culturally and religiously compliant options (e.g., Mudarabah)
+Savvy Bee solves this by automating savings, diversifying options, and using AI to guide users
+without complexity.
+3. Goals & Success Metrics
+Primary Goals
+1. 2. 3. 4. Increase user savings frequency and retention.
+Enable users to hit personal targets (rent, travel, emergencies).
+Give users diversified, inflation-protective saving options.
+Use AI to reduce savings friction and increase habit consistency.
+Success Metrics
+● D1 activation: % of users creating at least 1 savings product in the first 24 hours
+● 30-day retention: % users maintaining an active savings plan
+● Savings rate: Avg ₦ saved/week per active user
+● Product depth: % using 3+ savings products
+● Goal success rate: % of pots completed on or before deadline
+● AI Nudge response rate: CTR + conversion of nudges
+● Reduction in withdrawals: Lower % of premature withdrawals after AI corrections
+--- page 3 ---
+4. Scope
+In Scope (V1)
+● SmartSave (micro-savings automation)
+● FlexiSave (liquid savings wallet)
+● Goal Pots
+● Vaults (locked savings)
+● SavvyDollar (USD savings)
+● GoldNest (fractional gold)
+● Group Goals
+● AutoRound
+● Challenge Save
+● Mudarabah Save
+● AI:
+○ Savings recommendation engine
+○ Goal shortfall predictor
+○ Auto-rebalancing suggestions
+Out of Scope (V2+)
+● Full investment products
+● Salary split (“Save Before Spend”)
+● Family savings/Children accounts
+● Joint accounts
+● Credit score integration
+5. Product Requirements
+5.1 SmartSave (Automated Micro-Savings)
+Description
+AI automates small deposits based on spending patterns.
+--- page 4 ---
+User Requirements
+● Toggle SmartSave on/off
+● Choose aggressiveness (Low/Med/High)
+● Review weekly auto-saves
+● Override or cancel future SmartSave attempts
+Functional Requirements
+● Detect “safe-to-save” windows
+● Automatic debit from FlexiSave
+● Weekly savings summary
+● AI learns spending patterns over time
+5.2 Goal Pots
+Description
+Dedicated savings pots with targets and deadlines.
+User Requirements
+● Create/edit goal
+● Set target amount + deadline
+● Set frequency (daily/weekly/monthly)
+● Track progress visually
+Functional Requirements
+● Forecast completion likelihood
+● Warn users of shortfalls
+● Recommend catch-up plans
+● Allow deposits/withdrawals (no lock)
+5.3 Vaults (Locked Savings)
+Description
+--- page 5 ---
+Time-locked savings with higher yield.
+User Requirements
+● Choose lock duration (30, 60, 90, 180, 360 days)
+● See yield projections
+● Break lock early with penalty
+Functional Requirements
+● Lock/unlock state enforcement
+● Auto-rollover on maturity
+● Early break penalties configurable via admin panel
+5.4 FlexiSave (Instant Access Wallet)
+Description
+Primary savings wallet with no lock.
+Requirements
+● Deposit/withdraw instantly
+● Move money between products
+● Lower yield compared to vaults
+5.5 SavvyDollar (USD Savings)
+Description
+FX-hedged USD savings option.
+User Requirements
+● Convert NGN ↔ USD anytime
+● Track USD appreciation
+● View FX rate, fees, and spreads
+--- page 6 ---
+Functional Requirements
+● Integrate with FX provider API
+● Apply margin/spread
+● Provide USD balance & NGN equivalent view
+5.6 GoldNest (Fractional Gold Savings)
+Description
+Save in gold grams for long-term stability.
+User Requirements
+● Buy fractional gold
+● Sell and withdraw instantly
+● Track gold market price
+Functional Requirements
+● Fetch live gold price
+● Display historical chart (1W, 1M, 1Y, Max)
+● Minimum fractional purchase: 0.001g
+5.7 Group Goals
+Description
+Collaborative savings bucket shared with invited users.
+User Requirements
+● Create group goal
+● Invite members
+● Track contributions
+● Optional chat inside group
+● View leaderboard or hide identities
+--- page 7 ---
+Functional Requirements
+● Admin roles
+● Contribution reminders
+● Group progress dashboard
+● Real-time updating balances
+5.8 AutoRound (Transaction Rounding)
+Description
+Rounds up purchases and saves the difference.
+User Requirements
+● On/off toggle
+● Choose rounding type (₦50, ₦100, custom)
+● View history of round-ups
+Functional Requirements
+● Integrate with transaction feed
+● Compute round-up deltas
+● Auto-transfer delta to FlexiSave or a pot
+5.9 Challenge Save
+Description
+Gamified savings challenges.
+User Requirements
+● Choose from predefined challenges
+● Track streaks & progress
+● Get nudges when they miss days
+--- page 8 ---
+Functional Requirements
+● Streak engine
+● Penalties for breaking streak (optional)
+● Badges and reward logic
+5.10 Mudarabah Save
+Description
+Shariah-compliant profit-sharing savings.
+User Requirements
+● Opt into Mudarabah pool
+● View expected vs actual profit
+● Understand risk disclaimer
+Functional Requirements
+● Monthly profit calculation
+● Pro-rata distribution
+● Clear, regulated reporting
+6. AI SYSTEMS
+6.1 AI Savings Plan Recommendation Engine
+Description
+Creates personalized savings plans during onboarding and monthly.
+Requirements
+● Analyze cash flow
+--- page 9 ---
+● Recommend savings amounts per product
+● Provide rationale
+Acceptance Criteria
+● Recommendations delivered with 90% accuracy of user liquidity
+● All recommendations must be explainable
+6.2 Goal Shortfall Predictor
+Description
+Detects when users are falling behind goals.
+Requirements
+● Predict shortfall 7+ days ahead
+● Suggest corrective actions
+● Add one-tap approval for adjustments
+6.3 Auto-Rebalancing Suggestions
+Description
+AI identifies optimal yield/liquidity balance.
+Requirements
+● Suggest moving money from Flexi → Vaults
+● Suggest selling gold/USD during low cash periods
+● Must always require explicit user approval
+7. User Stories
+As a user…
+--- page 10 ---
+1. 2. 3. 4. 5. 6. 7. 8. I want Savvy Bee to save automatically so I don’t rely on discipline.
+I want clear savings categories for my goals.
+I want high-yield locked savings when I know I won’t touch the money.
+I want to protect my savings from inflation using USD and gold.
+I want to save with friends for group purposes.
+I want AI to warn me early if I’m likely to miss a goal.
+I want instant access to my money when needed.
+I want ethical saving options if I follow Shariah finance.
+8. UX Requirements
+Cross-Product
+● Unified “Savings Home” with all products displayed
+● Progress rings for each savings pot
+● Quick actions: Add Money, Withdraw, Edit, Auto-Save
+● AI Insights panel
+Accessibility
+● Clear APR/APY disclosure
+● Simple language
+● Support offline/weak network usage
+9. Technical Requirements
+Backend
+● Modular design using microservices
+● Transaction ledger with double-entry accounting
+● Real-time balance updates
+● Compliance (KYC/AML) integration
+● Audit logs for all AI actions
+Frontend
+● Modular savings widgets
+--- page 11 ---
+● Real-time updates triggered by WebSockets or polling
+● Educational tooltips
+APIs Needed
+● POST /savings/create
+● POST /vaults/lock
+● GET /ai/recommendations
+● POST /group-goals/invite
+● POST /usd/convert
+● GET /gold/price
+10. Risks & Mitigations
+Risk Impact Mitigation
+Users fear auto-debits High Transparent controls +
+notifications
+FX fluctuations High FX spread buffer +
+disclaimers
+Group goal defaults Medium Auto-reminders + flexible
+deposits
+AI mis-prediction Medium Human-readable
+explanations + user approval

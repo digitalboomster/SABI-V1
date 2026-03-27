@@ -1,0 +1,256 @@
+PRODUCT REQUIREMENTS DOCUMENT (PRD)
+Savvy Save – V1
+Product Pillar: Savings & Financial Resilience Role in Suite: Capital accumulation engine Primary Users: All Savvy Bee users Dependencies: Budget, Goals, Payments, AI Core (NAHL)
+
+1. Problem Statement
+Saving fails not because users don’t want to save, but because savings systems are rigid, disconnected, and emotionally misaligned with real life. Users save when it’s convenient, withdraw when stressed, and abandon plans when income fluctuates.
+Savvy Save reframes saving as a fluid, intelligent behavior, not a static lockbox. It adapts contributions in real time, protects critical funds, and routes money intelligently, while staying tightly integrated with Budget, Goals, and Debt.
+
+2. Product Vision
+Savvy Save is an AI-powered savings orchestration engine that:
+	•	Automatically captures surplus money
+	•	Protects savings from impulsive erosion
+	•	Aligns saving behavior with goals and life context
+	•	Dynamically balances liquidity vs growth
+PiggyVest helps you save money. Savvy Save helps money find you.
+
+
+3. Core Features
+
+Feature 1: SmartSave Auto-Capture Engine (AI)
+Description Automatically identifies surplus cash after obligations and goals, and sweeps it into savings without user friction daily, weekly, or event-based. The SmartSave engine automatically identifies surplus funds after essential expenses, debt obligations, and active goals are accounted for. Using transaction analysis and income pattern recognition, it determines when and how much to save without requiring manual user input. Unlike fixed auto-debits, this engine adapts to volatility. On high-income periods, it increases capture; during lean periods, it scales back gracefully. This ensures saving remains consistent without creating stress or liquidity shocks.
+Success is measured by increased savings consistency, higher average balances, and reduced user churn during income fluctuations.
+User Stories
+	•	As a user, I want to save without thinking about it.
+	•	As a variable earner, I want flexibility.
+Scenarios
+	•	Salary received → surplus auto-saved
+	•	Unexpected income → partial capture
+Success Metrics
+	•	Auto-save adoption rate
+	•	Increase in average balances
+
+Feature 2: Savings Buckets with Intelligence 
+Description Buckets (FlexiSave, Vaults, Emergency, USD (Future), Gold (Future) are not static, they adapt funding rules, withdrawal friction, and nudges based on purpose. Savvy Save organizes money into purpose-driven buckets such as FlexiSave, Emergency Fund, Vaults, SavvyDollar (USD), GoldNest, and Mudarabah Save. Each bucket has embedded intelligence governing funding rules, withdrawal friction, and nudging behavior.
+For example, emergency funds are shielded from impulsive withdrawals, while FlexiSave remains liquid. Long-term buckets prioritize preservation and inflation hedging. This structure allows users to clearly understand what their money is for while the system enforces discipline quietly in the background.
+
+User Stories
+	•	As a user, I want clarity on what money is for.
+Scenarios
+	•	Emergency bucket protected
+	•	FlexiSave freely withdrawable
+	•	Vaults Static, Tied to Yield and Expected Profit Rate in the future.
+Success Metrics
+	•	Bucket usage depth
+	•	Reduced emergency fund depletion
+Feature 3: Goal-Linked Saving (Shared Intelligence)
+Description Every savings bucket can be linked to a goal. Progress updates, shortfalls, and acceleration feed directly into Savvy Goals. Every savings bucket can be linked to a specific financial goal. Progress, shortfalls, and completion timelines are continuously recalculated and fed into the Savvy Goals engine. If a goal is falling behind, Savvy Save proactively suggests adjustments in contribution amounts or timing. This tight coupling ensures that savings never exist in isolation. Money saved always has a narrative, and goals are always grounded in reality.
+User Stories
+	•	As a user, I want savings to feel purposeful.
+Scenarios
+	•	Goal falling behind → increased savings suggestion
+Success Metrics
+	•	Goal-linked savings %
+	•	Goal completion rate
+
+Feature 4: Round-Ups & Micro-Saving Engine
+Description Rounds up transactions and captures “invisible money” into savings, configurable by category, merchant, or time. Savvy Save captures “invisible money” through transaction round-ups and micro-saving rules. Users can configure round-ups by merchant, category, or transaction size, allowing savings to accumulate passively without noticeable lifestyle impact. Over time, these small amounts compound into meaningful balances. The engine emphasizes psychological ease and users save more precisely because it doesn’t feel like saving.
+User Stories
+	•	As a spender, I want painless saving.
+Scenarios
+	•	₦4,850 spend → ₦150 saved
+Success Metrics
+	•	Micro-savings volume
+	•	User opt-in rate
+Feature 5: Dynamic Withdrawal Friction (AI)
+Description Withdrawal friction adapts to context—cooling-off periods increase during stress-spend cycles or before critical deadlines. Withdrawal friction is not static. Savvy Save dynamically adjusts cooling-off periods based on emotional spending signals, upcoming obligations, or recent financial stress events. For example, withdrawals from emergency funds may trigger a delay during high-risk emotional states.The goal is not to block users, but to insert reflection at the moment it matters most. This feature materially reduces regret-driven withdrawals while preserving user autonomy.
+User Stories
+	•	As a user, protect me from myself.
+Scenarios
+	•	Emotional spending detected → delay enforced
+Success Metrics
+	•	Prevented withdrawals
+	•	User trust score
+Feature 6: Smart Routing to FX, Gold & Ethical Savings (Future)
+Description AI recommends SavvyDollar, GoldNest, or Mudarabah Save based on time horizon, inflation risk, and user values. Savvy Save evaluates idle balances and long-term horizons to recommend routing funds into USD savings, fractional gold, or Shariah-compliant profit-sharing structures. These recommendations are framed as protective actions against inflation and currency risk rather than speculative investments. Users remain in control, but the system continuously educates and nudges toward better value preservation.
+User Stories
+	•	As a user, I don’t want to choose instruments.
+Scenarios
+	•	Long-term idle cash → FX / Gold suggestion
+Success Metrics
+	•	Adoption of value-added savings
+	•	Yield improvement vs cash
+
+Feature 7: Savings Health Score
+Description A real-time score reflecting resilience, liquidity, and future-readiness used across Budget, Goals, and Retirement. A real-time Savings Health Score summarizes liquidity, resilience, diversification, and consistency into a single, understandable metric. This score is shared across Budget, Goals, and Retirement, creating a unified financial health language throughout the app. Improvement in this score becomes a primary behavioral KPI for Savvy Bee.
+User Stories
+	•	As a user, I want to know if I’m okay.
+Success Metrics
+	•	Score improvement over time
+	•	Retention correlation
+
+
+
+Feature 8: Emergency Buffer Intelligence
+Description AI calculates ideal emergency size based on lifestyle, dependents, and volatility—and actively protects it. Savvy Save calculates a personalized emergency fund target based on lifestyle, dependents, fixed costs, and income volatility. It actively protects this buffer and deprioritizes non-essential withdrawals until adequacy is reached. This feature anchors financial stability before aggressive growth, ensuring users build wealth from a position of safety.
+User Stories
+	•	As a user, I want peace of mind.
+Success Metrics
+	•	Emergency adequacy ratio
+
+Feature 9: NAHL Savings Coach
+Description Explains why money was saved, warns before withdrawals, and celebrates milestones. NAHL explains why savings actions occurred, warns users before risky withdrawals, and celebrates milestones. These interactions are contextual and brief, reinforcing trust rather than nagging. The coach reframes saving as a collaboration rather than a restriction.
+Success Metrics
+	•	Chat engagement
+	•	Withdrawal reversal rate
+
+
+
+
+
+
+
+Feature 10: Savings → Investment Escalator
+Description Once savings thresholds are met, Savvy Save nudges users toward Savvy Bee Invest without forcing risk. Once savings milestones are reached, Savvy Save introduces Savvy Bee Invest as a natural next step. This transition is gradual, educational, and optional, ensuring users are emotionally and financially ready. This creates a seamless funnel from stability to wealth creation.
+
+Success Metrics
+	•	Conversion to investing
+	•	Asset growth per user
+
+Smart Tax Pots (Savings Layer Integration)
+Users can enable:
+	•	Auto-tax savings (e.g. 10–20% of tagged income) 
+	•	Dedicated Tax Vaults (locked until filing period) 
+	•	Expect Profit Rate on Tax vaults, transforming tax savings to an income generating activity (Shariah-friendly)
+
+Savings
+	•	SmartSave (automated micro-savings). 
+	•	Goal Pots (personalized targets including Smart Tax Pots) 
+	•	Vaults (locked savings). 
+	•	SavvyDollar (USD-denominated savings)-Future 
+	•	GoldNest (fractional gold saving)- Future 
+	•	Group Goals (collaborative savings) - Future 
+	•	AutoRound (transaction rounding). 
+	•	Challenge Save (gamified savings) - Temidayo and Game Development team to conceive a competitive savings game. 
+	•	FlexiSave (instant-access savings). 
+	•	Mudarabah Save (ethical, profit-sharing savings).  
+
+
+
+
+
+
+
+
+
+
+PRODUCT REQUIREMENTS DOCUMENT (PRD)
+Savvy Debt – V1
+Product Pillar: Financial Recovery & Stability Role in Suite: Risk reduction engine Primary Users: Users with loans, overdrafts, BNPL, informal debt Dependencies: Budget, Save, Payments, AI Core
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Problem Statement
+Debt tools today are punitive, shame-driven, and passive. They track balances but don’t optimize behavior, renegotiate reality, or help users escape cycles.
+Savvy Debt reframes debt as a system to be managed, optimized, and exited, not a moral failure.
+
+2. Product Vision
+Savvy Debt is an AI-driven debt optimization engine that:
+	•	Creates clarity across fragmented debts
+	•	Optimizes repayment strategies dynamically
+	•	Prevents relapse through behavioral intelligence
+	•	Actively cooperates with Savings and Budget
+
+3. Core Features 
+
+Feature 1: Unified Debt Ledger (Formal + Informal)
+Description Savvy Debt consolidates all obligations: bank loans, overdrafts, BNPL, salary advances, cooperative loans, and informal debts owed to individuals, into a single ledger. This eliminates blind spots and denial patterns common among users in debt. Visibility is the foundation of recovery.
+User Stories
+	•	As a user, I want everything in one place.
+Success Metrics
+	•	Debt coverage completeness
+
+
+
+Feature 2: Debt Health Score
+Description A single metric reflecting burden, risk, and trajectory. A continuously updated score reflects debt burden, interest exposure, repayment momentum, and income coverage. This score is surfaced alongside Savings and Budget health to show trade-offs clearly. Users track progress emotionally through this score, not just balances.
+Success Metrics
+	•	Score improvement over time
+
+Feature 3: AI Repayment Strategy Engine 
+Description Savvy Debt dynamically selects and adjusts repayment strategies such as snowball, avalanche, or hybrid based on income changes, interest rates, and behavioral signals. Unlike static plans, the strategy evolves in real time. This ensures the fastest, least painful path out of debt while maintaining user morale.
+User Stories
+	•	As a user, tell me the smartest path.
+Scenarios
+	•	Income spike → accelerated payoff
+Success Metrics
+	•	Time-to-debt-free reduction
+
+Feature 4: Budget-Protected Repayment Automation
+Description Debt repayments are embedded directly into the Savvy Budget as protected obligations. This prevents accidental underfunding and ensures consistency without manual effort. Missed payments drop significantly when repayment is treated as non-negotiable infrastructure.
+Success Metrics
+	•	Missed payment reduction
+Feature 5: Debt vs Save Optimizer (Shared Intelligence)
+Description Savvy Debt collaborates with Savvy Save to determine when to prioritize debt repayment versus building liquidity. For example, emergency funds may be prioritized over aggressive repayment in high-risk situations. This avoids the common trap of becoming debt-free but financially fragile.
+Success Metrics
+	•	Optimal allocation accuracy
+
+Feature 6: Emotional Debt Triggers Detection
+Description Identifies stress cycles that lead to borrowing and intervenes early. The system identifies patterns where stress, boredom, or social pressure lead to borrowing. When risk increases, Savvy Debt intervenes with warnings, spending limits, or alternative coping nudges. This is key to preventing relapse.
+Success Metrics
+	•	Reduction in repeat borrowing
+
+Feature 7: Renegotiation & Refinance Readiness
+Description Savvy Debt flags moments when users qualify for better terms, consolidation, or partner products. It prepares users with the right data and confidence to renegotiate. Over time, this reduces interest burden and accelerates recovery.
+Success Metrics
+	•	Successful renegotiations
+
+Feature 8: Informal Debt Social Tools
+Description Tracks owed-to-friends/family with reminders and reputational nudges.For debts owed to friends or family, Savvy Debt provides reminders, repayment tracking, and reputational nudges. This preserves relationships while restoring financial order.
+Success Metrics
+	•	Informal debt resolution rate
+
+Feature 9: NAHL Debt Coach
+Description Provides clarity, encouragement, and non-judgmental guidance. NAHL provides calm, judgment-free guidance throughout the debt journey. It reframes setbacks as data, not failure, and reinforces progress consistently. This emotional layer is essential for sustained engagement.
+Success Metrics
+	•	User sentiment
+	•	Reduced avoidance
+
+Feature 10: Debt Exit → Wealth Transition
+Description Once debt is cleared, users are immediately guided into Savvy Save and Goals. Momentum is preserved, and the identity shifts from “repaying” to “building.”
+Success Metrics
+	•	Post-debt savings adoption
+
+SYSTEM-LEVEL PRINCIPLE
+Savvy Save builds safety Savvy Debt removes drag Savvy Budget allocates reality Savvy Goals pulls users forward
+Together, they form a self-correcting financial system.
+
+
+

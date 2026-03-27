@@ -1,0 +1,174 @@
+Product Requirements Document (PRD)
+Savvy Budget – V1
+Product Owner: Omotunwase Osinaike and Deborah Caulrick Product Pillar: Tool’s backbone Target Release: Launch Core Loop Primary Users: Gen Z & Millennial individuals with variable or fixed income Secondary Users: Freelancers, creators, early professionals, SME operators
+
+1. Problem Statement
+Traditional budgeting tools fail because they assume stable income, rational behavior, and static futures. Nigerian users, in particular, operate in volatile income environments with inconsistent expenses, inflation pressure, and cultural obligations that defy rigid budgeting rules.
+Savvy Budget reframes budgeting as a living financial simulation, not a spreadsheet. It combines real transaction data, projected income, behavioral context, and AI-driven foresight to help users make better decisions before money is spent, not after.
+
+2. Product Vision
+Savvy Budget is an AI-native budgeting engine that:
+	•	Understands how users actually earn and spend
+	•	Simulates future scenarios before they happen
+	•	Automates budget adjustments dynamically
+	•	Acts as a financial co-pilot, not a ledger
+
+
+
+
+
+3. Core Features 
+
+Feature 1: Financial Persona & Budget Archetype Engine (AI)
+Description Onboarding uses conversational AI, transaction analysis, and income detection to classify users into budget archetypes (fixed-income planner, variable-income optimizer, obligation-heavy supporter, etc.). This determines default rules, buffers, and alerts.
+User Stories
+	•	As a freelancer, I want a budget that understands income volatility.
+	•	As a salaried user, I want my budget to reflect predictable flows.
+Scenarios
+	•	Irregular inflows detected → variable-income archetype applied
+	•	Salary + side hustle → hybrid archetype
+Success Metrics
+	•	≥85% onboarding completion
+	•	<10% users manually reclassify
+	•	Early retention (D7) >45%
+
+Feature 2: Envelope Budgeting with Dynamic Categories 
+Description Users allocate money into envelopes, but envelopes adapt dynamically based on spending velocity, upcoming obligations, and income timing.
+User Stories
+	•	As a user, I want clear limits without rigidity.
+	•	As a planner, I want confidence that essentials are covered.
+Scenarios
+	•	Food spend accelerating → envelope warning
+	•	Rent envelope protected from spillover
+Success Metrics
+	•	Envelope adherence rate
+	•	Reduction in month-end shortfalls
+
+Feature 3: AI Budget Autopilot 
+Description Users can enable “Autopilot,” allowing the AI to rebalance envelopes in real time within user-defined guardrails based on income changes, spending behavior, and future obligations.
+User Stories
+	•	As a busy user, I want my budget to self-correct.
+	•	As a cautious user, I want transparency and control.
+Scenarios
+	•	Unexpected income → AI reallocates surplus
+	•	Overspend in one category → AI compensates elsewhere
+Success Metrics
+	•	Autopilot opt-in rate
+	•	Reduction in budget failures
+	•	User trust score (qualitative)
+
+Feature 4: Future Income & Receivables Simulator 
+Description Savvy Budget projects future income using historical patterns, invoices, expected payments, and seasonal trends creating a forward-looking cashflow runway, not just a snapshot.
+User Stories
+	•	As a freelancer, I want to budget against money I haven’t received yet.
+	•	As a creator, I want visibility into future cash gaps.
+Scenarios
+	•	Expected client payment in 2 weeks → budget unlocked partially
+	•	Seasonal income dip predicted → alerts triggered
+Success Metrics
+	•	Accuracy of income projections
+	•	Reduction in cashflow shocks
+
+Feature 5: “Safe to Spend” Real-Time Indicator
+Description A constantly updating “Safe to Spend” number that accounts for bills, goals, buffers, and projected income abstracting complexity into a single decision aid.
+User Stories
+	•	As a user, I want to know if I can spend guilt-free.
+	•	As an anxious spender, I want clarity.
+Scenarios
+	•	User attempts discretionary spend → indicator adjusts
+	•	Upcoming obligation detected → safe amount reduced
+Success Metrics
+	•	Engagement with indicator
+	•	Reduction in impulsive overspending
+
+Feature 6: Budget Stress Testing & Scenario Lab 
+Description Users can simulate “ideal worlds” and worst cases job loss, income growth, inflation spikes, new dependents to see how their budget holds up.
+User Stories
+	•	As a planner, I want to stress-test my life choices.
+	•	As a risk-aware user, I want foresight.
+Scenarios
+	•	User simulates 20% income drop
+	•	System shows time-to-failure and mitigation steps
+Success Metrics
+	•	Scenario usage frequency
+	•	Actions taken post-simulation
+
+Feature 7: Obligation-Aware Budgeting (Cultural Context)
+Description Recognizes non-negotiable social and family obligations (support payments, ceremonies, dependents) and protects them from erosion.
+User Stories
+	•	As a Nigerian user, I want my real obligations respected.
+	•	As a supporter, I want predictability.
+Scenarios
+	•	Monthly family support locked
+	•	Event season detected → buffer increased
+Success Metrics
+	•	User satisfaction in emerging markets
+	•	Reduced obligation-related shortfalls
+
+Feature 8: Habit Loops & Budget Rituals
+Description Weekly and monthly rituals, check-ins, reflections, AI summaries, that reinforce behavior change.
+User Stories
+	•	As a user, I want budgeting to feel manageable.
+	•	As a learner, I want feedback.
+Scenarios
+	•	Weekly AI recap delivered
+	•	Missed ritual → gentle nudge
+Success Metrics
+	•	Ritual completion rate
+	•	Retention at 30/90 days
+Feature 9: Emotional Spend Detection & Reflection
+Description Links spending patterns to emotional contexts and surfaces reflective prompts without judgment.
+User Stories
+	•	As a self-aware user, I want insight, not shame.
+	•	As a growth-minded user, I want patterns revealed.
+Scenarios
+	•	Late-night delivery spike → reflection prompt
+	•	Stress spending trend detected
+Success Metrics
+	•	Engagement with reflections
+	•	Reduction in repeat patterns
+
+Feature 10: NAHL Budget Companion (AI Interface)
+Description NAHL acts as a conversational budgeting assistant, answering questions, explaining trade-offs, and guiding decisions in real time.
+User Stories
+	•	As a user, I want to ask “Can I afford this?”
+	•	As a beginner, I want explanations.
+Scenarios
+	•	User asks about overspending impact
+	•	NAHL explains consequences and alternatives
+Success Metrics
+	•	Chat engagement rate
+	•	Reduction in support tickets
+
+
+Appendix A: AI & Data Requirements
+	•	Transaction categorization engine
+	•	Income pattern recognition
+	•	Forecasting & simulation models
+	•	Real-time rules engine
+	•	Explainability layer (why decisions were made)
+Appendix B: Feature → Engineering Mapping
+Feature
+Engineering Requirements
+Persona Engine
+NLP onboarding, classifier
+Envelopes
+Ledger system, rules
+Autopilot
+Decision engine, guardrails
+Income Simulator
+Forecasting models
+Safe to Spend
+Real-time balance engine
+Scenario Lab
+Simulation engine
+Obligations
+Tagging & protection rules
+Rituals
+Scheduler & notification system
+Emotional Spend
+Pattern detection
+NAHL
+LLM orchestration
+
+
